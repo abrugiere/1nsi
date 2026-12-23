@@ -21,9 +21,9 @@
 - [x] 2.5 - Représentation d’un texte en machine
 
 ## Types construits
-- [ ] 3.1 - Tuples
-- [ ] 3.2 - Tableau indexé
-- [ ] 3.3 - Parcours séquentiel d’un tableau
+- [ ] 3.1 - Tableau indexé
+- [ ] 3.2 - Parcours séquentiel d’un tableau
+- [ ] 3.3 - Tuples
 - [ ] 3.4 - Dictionnaires par clés et valeurs
 
 ## Interactions entre l’homme et la machine sur le Web
